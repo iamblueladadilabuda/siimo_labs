@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 6
+names: ['bowl', 'glass', 'mug', 'plate', 'pot', 'utensil']
+
+roboflow:
+  workspace: university-a8ayn
+  project: kitchen-objects-rtaoe
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/university-a8ayn/kitchen-objects-rtaoe/dataset/1
